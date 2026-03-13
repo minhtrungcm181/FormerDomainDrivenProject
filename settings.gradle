@@ -1,0 +1,3 @@
+rootProject.name = 'ddd.example'
+include 'ddd-start'
+include 'ddd-controller'
